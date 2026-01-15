@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Web Designer & Developer</title>
+  <meta name="description" content="PR ROY – Professional Web Designer, Web Developer, SEO Expert, and Data Entry Operator offering modern, responsive, and SEO-friendly websites." />
+  <meta name="keywords" content="PR ROY, web designer, web developer, SEO expert, data entry operator, website design, SEO services" />
+  <meta name="author" content="PR ROY" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      color: #333;
+      transition: background 0.3s, color 0.3s;
+    }
+    body.dark {
+      background: #121212;
+      color: #e0e0e0;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav button {
+      margin-left: 15px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 { text-align:center; }
+    .box { background:#fff; padding:20px; border-radius:10px; }
+    body.dark .box { background:#1e1e1e; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PR ROY</h1>
+  <p>Website Designer | Developer | SEO Expert | Data Entry Operator</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#services">Services</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+  <button onclick="toggleDark()">Dark Mode</button>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about">
+    I am a professional Website Designer and Developer with strong experience in SEO optimization and accurate Data Entry services.
+    I help businesses grow online by creating fast, responsive, and search-engine-friendly websites.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <div class="skill-box box"><h3>Web Design</h3><p>Responsive, modern UI/UX design.</p></div>
+    <div class="skill-box box"><h3>Web Development</h3><p>HTML, CSS, JS, WordPress.</p></div>
+    <div class="skill-box box"><h3>SEO</h3><p>On-page & technical SEO.</p></div>
+    <div class="skill-box box"><h3>Data Entry</h3><p>Accurate and fast data handling.</p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="skills">
+    <div class="box"><h3>Website Design</h3><p>Professional business & personal websites.</p></div>
+    <div class="box"><h3>Website Development</h3><p>Fast, secure, and responsive development.</p></div>
+    <div class="box"><h3>SEO Services</h3><p>Improve Google ranking & traffic.</p></div>
+    <div class="box"><h3>Data Entry</h3><p>Excel, Google Sheets, CRM data.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>Designed and developed my own professional portfolio using modern HTML, CSS, and responsive design principles.</p>
+    </div>
+    <div class="project">
+      <h3>Small Business Website</h3>
+      <p>Created a fast, mobile-friendly website for a local business with basic SEO optimization.</p>
+    </div>
+    <div class="project">
+      <h3>SEO & Data Entry Work</h3>
+      <p>Handled keyword research, on-page SEO, and accurate data entry using spreadsheets.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form class="box" action="https://formspree.io/f/mqeeawlk" method="POST" style="max-width:500px;margin:auto;">
+    <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;margin:10px 0;">
+    <input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:10px;margin:10px 0;">
+    <textarea name="message" placeholder="Your Message" required style="width:100%;padding:10px;margin:10px 0;"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p style="text-align:center;">
+    Email: rdthm24+webdev@gmail.com<br>
+    Phone: 00000 00000<br>
+    <a href="https://wa.me/910000000000">WhatsApp Chat</a>
+  </p>
+  <iframe src="https://www.google.com/maps?q=India&output=embed" width="100%" height="300" style="border:0;border-radius:10px;" loading="lazy"></iframe>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> PR ROY | All Rights Reserved</p>
+</footer>
+
+<script>
+  document.getElementById("year").innerText = new Date().getFullYear();
+  function toggleDark(){ document.body.classList.toggle('dark'); }
+</script>
+
+</body>
+</html>
